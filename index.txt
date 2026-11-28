@@ -1,0 +1,5 @@
+Hello World!
+
+This is the first file in my new Git Repo.
+
+Imagine a bug has been fixed.
